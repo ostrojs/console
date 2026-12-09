@@ -133,7 +133,7 @@ class Command extends implement(CommandContracts, Interaction, CallCommands, Has
      */
     public execute() {
         let $method = typeof this['handle'] == 'function' ? 'handle' : '__invoke';
-        return this.$app.call(this, $method);
+        return (this.$app as any).call(this, $method);
     }
     /**
      * __invoke method.
