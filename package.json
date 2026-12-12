@@ -1,6 +1,6 @@
 {
     "name": "@ostro/console",
-    "version": "2.0.0-alpha.5",
+    "version": "2.0.0",
     "description": "Command module for OstroJS",
     "main": "application.js",
     "types": ".typed/application.d.ts",
@@ -22,8 +22,8 @@
         "lint:check": "tsc --noEmit"
     },
     "dependencies": {
-        "@ostro/contracts": "^2.0.0-alpha.6",
-        "@ostro/support": "^2.0.0-alpha.4",
+        "@ostro/contracts": "^2.0.0",
+        "@ostro/support": "^2.0.0",
         "commander": "^8.3.0",
         "lodash": "^4.17.21",
         "string-argv": "^0.3.2"
@@ -48,7 +48,7 @@
     },
     "homepage": "https://github.com/ostrojs/console#readme",
     "devDependencies": {
-        "@ostro/builder": "^2.0.0-alpha.5",
+        "@ostro/builder": "^2.0.0",
         "@types/jest": "^30.0.0",
         "@types/node": "^22.0.0",
         "jest": "^30.5.2",
